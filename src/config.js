@@ -19,5 +19,9 @@ module.exports = {
         leaveOnEnd: true,
         leaveOnEndCooldown: 300_000,
         selfDeaf: true,
+        disableEqualizer: true,
+        disableBiquad: true,
+        disableResampler: true,
+        leaveOnEmpty: true
     },
 };
